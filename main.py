@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Front page for Friday 4 December 2026 (26 stories, 16 regions).
+"""Front page for Friday 4 December 2026 (26 stories, 18 regions).
 
 The finished page is stored next to this program as entry.png.
 Running the program copies those bytes unchanged to
